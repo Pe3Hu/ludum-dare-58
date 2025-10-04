@@ -1,0 +1,6 @@
+res://entities/unit/gatekeeper/gatekeeper.tscn
+res://addons/phantom_camera/themes/theme.tres
+res://entities/unit/robber/robber.tscn
+res://resources/ocean/island.gd
+res://resources/ocean/ocean.gd
+res://entities/unit/robber/robber.gd
